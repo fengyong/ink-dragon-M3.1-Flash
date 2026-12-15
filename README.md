@@ -7,6 +7,7 @@
 ![成片抽帧验收](assets/ref/成片抽帧验收.png)
 
 > 成片:`out/molong_4k60.mp4`(34.8 MB) · 预览:`out/preview_960.mp4`
+> 仓库:https://github.com/fengyong/ink-dragon-M3.1-Flash
 
 ---
 
@@ -38,7 +39,7 @@
 ## 三、目录结构
 
 ```
-ink-dragon/
+ink-dragon-M3.1-Flash/
 ├── src/                     # 全部源代码(约 4200 行)
 │   ├── config.py            # 画布/帧率/时长/质量档位
 │   ├── palette.py           # 东方配色常量
