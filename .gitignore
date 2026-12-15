@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 4K 帧序列体积过大(~8GB),不入库;用 make final 可完整复现
+assets/frames/
+assets/frames_preview/
+assets/cache/
+assets/render_final.log
