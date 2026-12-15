@@ -4,7 +4,9 @@
 > **没有任何一帧来自 AI 图片/视频生成服务**——宣纸纤维、墨迹晕染、山峦云雾、
 > 巨龙、书法与印章，全部由本仓库的 Python 代码程序化绘制。
 
-![九幕分镜](assets/ref/flow_sheet.png)
+![成片抽帧验收](assets/ref/成片抽帧验收.png)
+
+> 成片:`out/molong_4k60.mp4`(34.8 MB) · 预览:`out/preview_960.mp4`
 
 ---
 
@@ -56,8 +58,8 @@ ink-dragon/
 │   └── build.py             # ffmpeg 封装
 ├── assets/
 │   ├── audio/molong.wav     # 原创音轨(48kHz/16bit/立体声/20.000s)
-│   ├── ref/                 # 过程参考图(字形取形、流程图、诊断图)
-│   └── frames_key/          # 关键帧(每 0.5 秒一张,4K)
+│   ├── ref/                 # 过程参考图(取形参考、迭代对比、诊断图、验收抽帧)
+│   └── frames_key/          # 关键帧(每秒一张,1920×1080)
 ├── out/
 │   ├── molong_4k60.mp4      # 成片
 │   └── preview_960.mp4      # 预览片
