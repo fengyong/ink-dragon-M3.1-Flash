@@ -8,3 +8,6 @@ assets/frames/
 assets/frames_preview/
 assets/cache/
 assets/render_final.log
+
+# 验收抽帧原图(体积大,不入库;汇总图见 assets/ref/)
+out/check/
